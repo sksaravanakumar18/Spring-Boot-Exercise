@@ -1,0 +1,1810 @@
+[
+  {
+    "id": "basics-star-pyramid",
+    "title": "Print Star Pyramid",
+    "topic": "Basics & Syntax",
+    "difficulty": "Easy",
+    "statement": "Print a centered star pyramid for n rows.",
+    "inputFormat": "Single integer n",
+    "outputFormat": "n lines pyramid",
+    "examples": [
+      {"input": "3", "output": "  *\n ***\n*****"}
+    ],
+    "testCases": [
+      {"input": "2", "expectedOutput": " *\n***", "hidden": false},
+      {"input": "4", "expectedOutput": "   *\n  ***\n *****\n*******", "hidden": true}
+    ]
+  },
+  {
+    "id": "basics-swap",
+    "title": "Swap Two Numbers",
+    "topic": "Basics & Syntax",
+    "difficulty": "Easy",
+    "statement": "Swap two integers with and without a temp variable.",
+    "inputFormat": "Two integers a b",
+    "outputFormat": "Two integers after swap",
+    "examples": [
+      {"input": "3 5", "output": "5 3"}
+    ],
+    "testCases": [
+      {"input": "1 2", "expectedOutput": "2 1", "hidden": false},
+      {"input": "-7 4", "expectedOutput": "4 -7", "hidden": true}
+    ]
+  },
+  {
+    "id": "basics-palindrome-number",
+    "title": "Palindrome Number",
+    "topic": "Basics & Syntax",
+    "difficulty": "Easy",
+    "statement": "Check if a number is palindrome.",
+    "inputFormat": "Integer n",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "121", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "121", "expectedOutput": "true", "hidden": false},
+      {"input": "123", "expectedOutput": "false", "hidden": true}
+    ]
+  },
+  {
+    "id": "basics-palindrome-string",
+    "title": "Palindrome String",
+    "topic": "Basics & Syntax",
+    "difficulty": "Easy",
+    "statement": "Check if a string is palindrome (case-insensitive).",
+    "inputFormat": "Single line string",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "madam", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "RaceCar", "expectedOutput": "true", "hidden": false},
+      {"input": "hello", "expectedOutput": "false", "hidden": true}
+    ]
+  },
+  {
+    "id": "basics-fibonacci",
+    "title": "Fibonacci Series",
+    "topic": "Basics & Syntax",
+    "difficulty": "Easy",
+    "statement": "Print first n Fibonacci numbers starting from 0.",
+    "inputFormat": "Integer n",
+    "outputFormat": "Space-separated sequence",
+    "examples": [
+      {"input": "5", "output": "0 1 1 2 3"}
+    ],
+    "testCases": [
+      {"input": "6", "expectedOutput": "0 1 1 2 3 5", "hidden": false},
+      {"input": "1", "expectedOutput": "0", "hidden": true}
+    ]
+  },
+  {
+    "id": "control-calculator",
+    "title": "Switch Calculator",
+    "topic": "Control Flow & Logic",
+    "difficulty": "Easy",
+    "statement": "Build a calculator using switch for + - * /.",
+    "inputFormat": "a operator b",
+    "outputFormat": "Result or error message",
+    "examples": [
+      {"input": "5 + 3", "output": "8"}
+    ],
+    "testCases": [
+      {"input": "10 / 2", "expectedOutput": "5", "hidden": false},
+      {"input": "8 / 0", "expectedOutput": "ERROR", "hidden": true}
+    ]
+  },
+  {
+    "id": "control-minmax",
+    "title": "Largest and Smallest",
+    "topic": "Control Flow & Logic",
+    "difficulty": "Easy",
+    "statement": "Find largest and smallest among N numbers.",
+    "inputFormat": "n then n integers",
+    "outputFormat": "min max",
+    "examples": [
+      {"input": "5\n1 5 3 2 4", "output": "1 5"}
+    ],
+    "testCases": [
+      {"input": "3\n7 2 9", "expectedOutput": "2 9", "hidden": false},
+      {"input": "1\n4", "expectedOutput": "4 4", "hidden": true}
+    ]
+  },
+  {
+    "id": "control-guess",
+    "title": "Number Guessing",
+    "topic": "Control Flow & Logic",
+    "difficulty": "Easy",
+    "statement": "Simulate number guessing feedback (higher/lower/correct).",
+    "inputFormat": "secret guess",
+    "outputFormat": "higher | lower | correct",
+    "examples": [
+      {"input": "7 3", "output": "higher"}
+    ],
+    "testCases": [
+      {"input": "5 9", "expectedOutput": "lower", "hidden": false},
+      {"input": "10 10", "expectedOutput": "correct", "hidden": true}
+    ]
+  },
+  {
+    "id": "arrays-second-largest",
+    "title": "Second Largest",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "statement": "Find second largest distinct element.",
+    "inputFormat": "n then array",
+    "outputFormat": "second largest or NA",
+    "examples": [
+      {"input": "5\n1 5 3 4 2", "output": "4"}
+    ],
+    "testCases": [
+      {"input": "4\n7 7 7 7", "expectedOutput": "NA", "hidden": false},
+      {"input": "6\n9 2 8 8 7 1", "expectedOutput": "8", "hidden": true}
+    ]
+  },
+  {
+    "id": "arrays-rotate-left",
+    "title": "Rotate Array Left",
+    "topic": "Arrays",
+    "difficulty": "Medium",
+    "statement": "Rotate array to the left by k positions.",
+    "inputFormat": "n\narray\nk",
+    "outputFormat": "rotated array",
+    "examples": [
+      {"input": "5\n1 2 3 4 5\n2", "output": "3 4 5 1 2"}
+    ],
+    "testCases": [
+      {"input": "4\n10 20 30 40\n1", "expectedOutput": "20 30 40 10", "hidden": false},
+      {"input": "6\n1 2 3 4 5 6\n4", "expectedOutput": "5 6 1 2 3 4", "hidden": true}
+    ]
+  },
+  {
+    "id": "arrays-merge-sorted",
+    "title": "Merge Two Sorted Arrays",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "statement": "Merge two sorted arrays in O(n+m).",
+    "inputFormat": "n\narrayA\nm\narrayB",
+    "outputFormat": "merged sorted array",
+    "examples": [
+      {"input": "3\n1 3 5\n3\n2 4 6", "output": "1 2 3 4 5 6"}
+    ],
+    "testCases": [
+      {"input": "2\n1 2\n2\n3 4", "expectedOutput": "1 2 3 4", "hidden": false},
+      {"input": "1\n5\n3\n1 2 9", "expectedOutput": "1 2 5 9", "hidden": true}
+    ]
+  },
+  {
+    "id": "arrays-missing-number",
+    "title": "Missing Number",
+    "topic": "Arrays",
+    "difficulty": "Easy",
+    "statement": "Find missing number from 1..N.",
+    "inputFormat": "n\narray (n-1 numbers)",
+    "outputFormat": "missing number",
+    "examples": [
+      {"input": "5\n1 2 4 5", "output": "3"}
+    ],
+    "testCases": [
+      {"input": "4\n2 3 4", "expectedOutput": "1", "hidden": false},
+      {"input": "6\n1 2 3 4 6", "expectedOutput": "5", "hidden": true}
+    ]
+  },
+  {
+    "id": "strings-anagram",
+    "title": "Check Anagram",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "statement": "Check if two strings are anagrams.",
+    "inputFormat": "s1\ns2",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "listen\nsilent", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "rat\ncar", "expectedOutput": "false", "hidden": false},
+      {"input": "triangle\nintegral", "expectedOutput": "true", "hidden": true}
+    ]
+  },
+  {
+    "id": "strings-first-nonrepeating",
+    "title": "First Non-Repeating Character",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "statement": "Return first non-repeating character or NA.",
+    "inputFormat": "string s",
+    "outputFormat": "character or NA",
+    "examples": [
+      {"input": "aabbcdd", "output": "c"}
+    ],
+    "testCases": [
+      {"input": "aabb", "expectedOutput": "NA", "hidden": false},
+      {"input": "swiss", "expectedOutput": "w", "hidden": true}
+    ]
+  },
+  {
+    "id": "strings-compress",
+    "title": "String Compression",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "statement": "Compress string (aaabb → a3b2).",
+    "inputFormat": "string s",
+    "outputFormat": "compressed string",
+    "examples": [
+      {"input": "aaabb", "output": "a3b2"}
+    ],
+    "testCases": [
+      {"input": "abcd", "expectedOutput": "a1b1c1d1", "hidden": false},
+      {"input": "aabccc", "expectedOutput": "a2b1c3", "hidden": true}
+    ]
+  },
+  {
+    "id": "strings-capitalize",
+    "title": "Capitalize Each Word",
+    "topic": "Strings",
+    "difficulty": "Easy",
+    "statement": "Capitalize the first letter of each word.",
+    "inputFormat": "sentence",
+    "outputFormat": "capitalized sentence",
+    "examples": [
+      {"input": "hello world", "output": "Hello World"}
+    ],
+    "testCases": [
+      {"input": "java is fun", "expectedOutput": "Java Is Fun", "hidden": false},
+      {"input": "spring boot", "expectedOutput": "Spring Boot", "hidden": true}
+    ]
+  },
+  {
+    "id": "oop-bank-account",
+    "title": "Bank Account System",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "statement": "Simulate deposit and withdraw with validation.",
+    "inputFormat": "balance\noperation amount",
+    "outputFormat": "final balance or error",
+    "examples": [
+      {"input": "100\nwithdraw 30", "output": "70"}
+    ],
+    "testCases": [
+      {"input": "50\ndeposit 20", "expectedOutput": "70", "hidden": false},
+      {"input": "40\nwithdraw 60", "expectedOutput": "ERROR", "hidden": true}
+    ]
+  },
+  {
+    "id": "oop-inheritance-vehicle",
+    "title": "Vehicle Inheritance",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "statement": "Demonstrate overridden start method for Car and Bike.",
+    "inputFormat": "vehicleType (car|bike)",
+    "outputFormat": "start message",
+    "examples": [
+      {"input": "car", "output": "Car starts"}
+    ],
+    "testCases": [
+      {"input": "bike", "expectedOutput": "Bike starts", "hidden": false},
+      {"input": "car", "expectedOutput": "Car starts", "hidden": true}
+    ]
+  },
+  {
+    "id": "oop-polymorphism-shapes",
+    "title": "Shape Area Calculator",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "statement": "Compute area using polymorphism for circle or rectangle.",
+    "inputFormat": "type value(s)",
+    "outputFormat": "area",
+    "examples": [
+      {"input": "circle 2", "output": "12.57"}
+    ],
+    "testCases": [
+      {"input": "rectangle 2 3", "expectedOutput": "6", "hidden": false},
+      {"input": "circle 1", "expectedOutput": "3.14", "hidden": true}
+    ]
+  },
+  {
+    "id": "oop-immutable-class",
+    "title": "Immutable Class",
+    "topic": "OOP",
+    "difficulty": "Easy",
+    "statement": "Create immutable Person with name and age.",
+    "inputFormat": "name age newAge",
+    "outputFormat": "original age",
+    "examples": [
+      {"input": "Sam 20 25", "output": "20"}
+    ],
+    "testCases": [
+      {"input": "Ava 30 35", "expectedOutput": "30", "hidden": false},
+      {"input": "Leo 18 21", "expectedOutput": "18", "hidden": true}
+    ]
+  },
+  {
+    "id": "exception-custom",
+    "title": "Custom Exceptions",
+    "topic": "Exception Handling",
+    "difficulty": "Easy",
+    "statement": "Throw InvalidAgeException if age < 18.",
+    "inputFormat": "age",
+    "outputFormat": "valid or error",
+    "examples": [
+      {"input": "20", "output": "valid"}
+    ],
+    "testCases": [
+      {"input": "15", "expectedOutput": "error", "hidden": false},
+      {"input": "22", "expectedOutput": "valid", "hidden": true}
+    ]
+  },
+  {
+    "id": "exception-wrap",
+    "title": "Exception Wrapping",
+    "topic": "Exception Handling",
+    "difficulty": "Easy",
+    "statement": "Wrap original exception with custom message.",
+    "inputFormat": "message",
+    "outputFormat": "Wrapped: message",
+    "examples": [
+      {"input": "IO failed", "output": "Wrapped: IO failed"}
+    ],
+    "testCases": [
+      {"input": "db error", "expectedOutput": "Wrapped: db error", "hidden": false},
+      {"input": "timeout", "expectedOutput": "Wrapped: timeout", "hidden": true}
+    ]
+  },
+  {
+    "id": "exception-try-with-resources",
+    "title": "Try-With-Resources",
+    "topic": "Exception Handling",
+    "difficulty": "Easy",
+    "statement": "Ensure resource closes automatically.",
+    "inputFormat": "resourceName",
+    "outputFormat": "Closed resourceName",
+    "examples": [
+      {"input": "file", "output": "Closed file"}
+    ],
+    "testCases": [
+      {"input": "socket", "expectedOutput": "Closed socket", "hidden": false},
+      {"input": "stream", "expectedOutput": "Closed stream", "hidden": true}
+    ]
+  },
+  {
+    "id": "exception-multi-catch",
+    "title": "Multi-Catch",
+    "topic": "Exception Handling",
+    "difficulty": "Easy",
+    "statement": "Handle multiple exception types.",
+    "inputFormat": "type",
+    "outputFormat": "Handled type",
+    "examples": [
+      {"input": "IO", "output": "Handled IO"}
+    ],
+    "testCases": [
+      {"input": "NULL", "expectedOutput": "Handled NULL", "hidden": false},
+      {"input": "ARITH", "expectedOutput": "Handled ARITH", "hidden": true}
+    ]
+  },
+  {
+    "id": "collections-arraylist-crud",
+    "title": "ArrayList CRUD",
+    "topic": "Collections",
+    "difficulty": "Easy",
+    "statement": "Perform add, update, delete operations.",
+    "inputFormat": "list\noperation",
+    "outputFormat": "updated list",
+    "examples": [
+      {"input": "1 2 3\nadd 4", "output": "1 2 3 4"}
+    ],
+    "testCases": [
+      {"input": "1 2 3\nremove 2", "expectedOutput": "1 3", "hidden": false},
+      {"input": "4 5\nupdate 0 9", "expectedOutput": "9 5", "hidden": true}
+    ]
+  },
+  {
+    "id": "collections-remove-duplicates",
+    "title": "Remove Duplicates",
+    "topic": "Collections",
+    "difficulty": "Easy",
+    "statement": "Remove duplicates using Set.",
+    "inputFormat": "array",
+    "outputFormat": "unique elements",
+    "examples": [
+      {"input": "1 2 2 3", "output": "1 2 3"}
+    ],
+    "testCases": [
+      {"input": "5 5 5", "expectedOutput": "5", "hidden": false},
+      {"input": "2 3 2 4", "expectedOutput": "2 3 4", "hidden": true}
+    ]
+  },
+  {
+    "id": "collections-sort-objects",
+    "title": "Sort Objects",
+    "topic": "Collections",
+    "difficulty": "Easy",
+    "statement": "Sort employees by salary.",
+    "inputFormat": "name:salary list",
+    "outputFormat": "sorted by salary",
+    "examples": [
+      {"input": "A:500 B:300", "output": "B:300 A:500"}
+    ],
+    "testCases": [
+      {"input": "C:700 A:200", "expectedOutput": "A:200 C:700", "hidden": false},
+      {"input": "X:100 Y:100", "expectedOutput": "X:100 Y:100", "hidden": true}
+    ]
+  },
+  {
+    "id": "collections-lru-cache",
+    "title": "LRU Cache",
+    "topic": "Collections",
+    "difficulty": "Medium",
+    "statement": "Simulate LRU cache with capacity 2.",
+    "inputFormat": "sequence",
+    "outputFormat": "cache state",
+    "examples": [
+      {"input": "1 2 1 3", "output": "1 3"}
+    ],
+    "testCases": [
+      {"input": "1 2 3", "expectedOutput": "2 3", "hidden": false},
+      {"input": "1 2 1 2", "expectedOutput": "1 2", "hidden": true}
+    ]
+  },
+  {
+    "id": "collections-custom-key",
+    "title": "Custom Key HashMap",
+    "topic": "Collections",
+    "difficulty": "Easy",
+    "statement": "Demonstrate equals/hashCode contract.",
+    "inputFormat": "keyA keyB",
+    "outputFormat": "same or different",
+    "examples": [
+      {"input": "A A", "output": "same"}
+    ],
+    "testCases": [
+      {"input": "A B", "expectedOutput": "different", "hidden": false},
+      {"input": "X X", "expectedOutput": "same", "hidden": true}
+    ]
+  },
+  {
+    "id": "generics-box",
+    "title": "Generic Box<T>",
+    "topic": "Generics",
+    "difficulty": "Easy",
+    "statement": "Create a generic Box that stores a value.",
+    "inputFormat": "value",
+    "outputFormat": "same value",
+    "examples": [
+      {"input": "hello", "output": "hello"}
+    ],
+    "testCases": [
+      {"input": "42", "expectedOutput": "42", "hidden": false},
+      {"input": "java", "expectedOutput": "java", "hidden": true}
+    ]
+  },
+  {
+    "id": "generics-bounded",
+    "title": "Bounded Type",
+    "topic": "Generics",
+    "difficulty": "Easy",
+    "statement": "Accept only Number types and sum them.",
+    "inputFormat": "a b",
+    "outputFormat": "sum",
+    "examples": [
+      {"input": "2 3", "output": "5"}
+    ],
+    "testCases": [
+      {"input": "1 4", "expectedOutput": "5", "hidden": false},
+      {"input": "10 20", "expectedOutput": "30", "hidden": true}
+    ]
+  },
+  {
+    "id": "generics-wildcards",
+    "title": "Wildcards PECS",
+    "topic": "Generics",
+    "difficulty": "Easy",
+    "statement": "Demonstrate read/write with ? extends and ? super.",
+    "inputFormat": "type",
+    "outputFormat": "read-only or write-only",
+    "examples": [
+      {"input": "extends", "output": "read-only"}
+    ],
+    "testCases": [
+      {"input": "super", "expectedOutput": "write-only", "hidden": false},
+      {"input": "extends", "expectedOutput": "read-only", "hidden": true}
+    ]
+  },
+  {
+    "id": "generics-type-erasure",
+    "title": "Type Erasure",
+    "topic": "Generics",
+    "difficulty": "Easy",
+    "statement": "Show that List<Integer> and List<String> have same runtime class.",
+    "inputFormat": "two list types",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "Integer String", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "Integer String", "expectedOutput": "true", "hidden": false},
+      {"input": "Long Double", "expectedOutput": "true", "hidden": true}
+    ]
+  },
+  {
+    "id": "java8-even-squares",
+    "title": "Even Squares",
+    "topic": "Java 8+",
+    "difficulty": "Easy",
+    "statement": "Filter even numbers and square them.",
+    "inputFormat": "array",
+    "outputFormat": "even squares",
+    "examples": [
+      {"input": "1 2 3 4", "output": "4 16"}
+    ],
+    "testCases": [
+      {"input": "2 5 6", "expectedOutput": "4 36", "hidden": false},
+      {"input": "1 3", "expectedOutput": "", "hidden": true}
+    ]
+  },
+  {
+    "id": "java8-grouping",
+    "title": "Grouping",
+    "topic": "Java 8+",
+    "difficulty": "Easy",
+    "statement": "Group words by length.",
+    "inputFormat": "words",
+    "outputFormat": "length:words",
+    "examples": [
+      {"input": "a bb ccc", "output": "1:a 2:bb 3:ccc"}
+    ],
+    "testCases": [
+      {"input": "hi bye", "expectedOutput": "2:hi 3:bye", "hidden": false},
+      {"input": "java code", "expectedOutput": "4:java 4:code", "hidden": true}
+    ]
+  },
+  {
+    "id": "java8-optional",
+    "title": "Optional Usage",
+    "topic": "Java 8+",
+    "difficulty": "Easy",
+    "statement": "Return value or default if null.",
+    "inputFormat": "value or null",
+    "outputFormat": "value or default",
+    "examples": [
+      {"input": "null", "output": "default"}
+    ],
+    "testCases": [
+      {"input": "hello", "expectedOutput": "hello", "hidden": false},
+      {"input": "null", "expectedOutput": "default", "hidden": true}
+    ]
+  },
+  {
+    "id": "java8-reduce-collect",
+    "title": "Reduce vs Collect",
+    "topic": "Java 8+",
+    "difficulty": "Easy",
+    "statement": "Sum numbers using reduce/collect.",
+    "inputFormat": "array",
+    "outputFormat": "sum",
+    "examples": [
+      {"input": "1 2 3", "output": "6"}
+    ],
+    "testCases": [
+      {"input": "4 5", "expectedOutput": "9", "hidden": false},
+      {"input": "10", "expectedOutput": "10", "hidden": true}
+    ]
+  },
+  {
+    "id": "threads-thread-runnable",
+    "title": "Thread vs Runnable",
+    "topic": "Multithreading",
+    "difficulty": "Easy",
+    "statement": "Demonstrate both approaches.",
+    "inputFormat": "mode",
+    "outputFormat": "Thread or Runnable",
+    "examples": [
+      {"input": "thread", "output": "Thread"}
+    ],
+    "testCases": [
+      {"input": "runnable", "expectedOutput": "Runnable", "hidden": false},
+      {"input": "thread", "expectedOutput": "Thread", "hidden": true}
+    ]
+  },
+  {
+    "id": "threads-producer-consumer",
+    "title": "Producer Consumer",
+    "topic": "Multithreading",
+    "difficulty": "Medium",
+    "statement": "Simulate producer-consumer with queue size 1.",
+    "inputFormat": "produceCount",
+    "outputFormat": "produced=consumed",
+    "examples": [
+      {"input": "3", "output": "produced=3 consumed=3"}
+    ],
+    "testCases": [
+      {"input": "2", "expectedOutput": "produced=2 consumed=2", "hidden": false},
+      {"input": "5", "expectedOutput": "produced=5 consumed=5", "hidden": true}
+    ]
+  },
+  {
+    "id": "threads-race-condition",
+    "title": "Race Condition Fix",
+    "topic": "Multithreading",
+    "difficulty": "Medium",
+    "statement": "Increment counter with synchronization.",
+    "inputFormat": "threads increments",
+    "outputFormat": "final count",
+    "examples": [
+      {"input": "2 1000", "output": "2000"}
+    ],
+    "testCases": [
+      {"input": "3 10", "expectedOutput": "30", "hidden": false},
+      {"input": "4 5", "expectedOutput": "20", "hidden": true}
+    ]
+  },
+  {
+    "id": "threads-executor-future",
+    "title": "ExecutorService",
+    "topic": "Multithreading",
+    "difficulty": "Easy",
+    "statement": "Use Callable and Future to compute sum.",
+    "inputFormat": "a b",
+    "outputFormat": "sum",
+    "examples": [
+      {"input": "2 3", "output": "5"}
+    ],
+    "testCases": [
+      {"input": "5 7", "expectedOutput": "12", "hidden": false},
+      {"input": "1 1", "expectedOutput": "2", "hidden": true}
+    ]
+  },
+  {
+    "id": "threads-completablefuture",
+    "title": "CompletableFuture Chain",
+    "topic": "Multithreading",
+    "difficulty": "Medium",
+    "statement": "Chain async operations: (x + 1) * 2.",
+    "inputFormat": "x",
+    "outputFormat": "result",
+    "examples": [
+      {"input": "3", "output": "8"}
+    ],
+    "testCases": [
+      {"input": "1", "expectedOutput": "4", "hidden": false},
+      {"input": "5", "expectedOutput": "12", "hidden": true}
+    ]
+  },
+  {
+    "id": "jvm-stack-heap",
+    "title": "Stack vs Heap",
+    "topic": "JVM & Memory",
+    "difficulty": "Easy",
+    "statement": "Identify where primitive and object are stored.",
+    "inputFormat": "valueType",
+    "outputFormat": "stack or heap",
+    "examples": [
+      {"input": "int", "output": "stack"}
+    ],
+    "testCases": [
+      {"input": "object", "expectedOutput": "heap", "hidden": false},
+      {"input": "int", "expectedOutput": "stack", "hidden": true}
+    ]
+  },
+  {
+    "id": "jvm-string-pool",
+    "title": "String Pool",
+    "topic": "JVM & Memory",
+    "difficulty": "Easy",
+    "statement": "Check if interned strings are ==.",
+    "inputFormat": "string1 string2",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "hello hello", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "hi hi", "expectedOutput": "true", "hidden": false},
+      {"input": "new new", "expectedOutput": "true", "hidden": true}
+    ]
+  },
+  {
+    "id": "jvm-gc",
+    "title": "GC Behavior",
+    "topic": "JVM & Memory",
+    "difficulty": "Easy",
+    "statement": "Explain GC non-deterministic behavior.",
+    "inputFormat": "question",
+    "outputFormat": "non-deterministic",
+    "examples": [
+      {"input": "gc", "output": "non-deterministic"}
+    ],
+    "testCases": [
+      {"input": "gc", "expectedOutput": "non-deterministic", "hidden": false},
+      {"input": "finalize", "expectedOutput": "deprecated", "hidden": true}
+    ]
+  },
+  {
+    "id": "jvm-references",
+    "title": "Weak vs Soft Reference",
+    "topic": "JVM & Memory",
+    "difficulty": "Easy",
+    "statement": "Weak is cleared earlier than soft.",
+    "inputFormat": "type",
+    "outputFormat": "cleared earlier",
+    "examples": [
+      {"input": "weak", "output": "cleared earlier"}
+    ],
+    "testCases": [
+      {"input": "soft", "expectedOutput": "cleared later", "hidden": false},
+      {"input": "weak", "expectedOutput": "cleared earlier", "hidden": true}
+    ]
+  },
+  {
+    "id": "io-buffered",
+    "title": "Buffered vs Unbuffered",
+    "topic": "I/O & NIO",
+    "difficulty": "Easy",
+    "statement": "Buffered copy is faster.",
+    "inputFormat": "mode",
+    "outputFormat": "faster or slower",
+    "examples": [
+      {"input": "buffered", "output": "faster"}
+    ],
+    "testCases": [
+      {"input": "unbuffered", "expectedOutput": "slower", "hidden": false},
+      {"input": "buffered", "expectedOutput": "faster", "hidden": true}
+    ]
+  },
+  {
+    "id": "io-readalllines",
+    "title": "Files.readAllLines",
+    "topic": "I/O & NIO",
+    "difficulty": "Easy",
+    "statement": "Read all lines and return line count.",
+    "inputFormat": "line1|line2|...",
+    "outputFormat": "count",
+    "examples": [
+      {"input": "a|b|c", "output": "3"}
+    ],
+    "testCases": [
+      {"input": "x|y", "expectedOutput": "2", "hidden": false},
+      {"input": "one", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "io-file-watcher",
+    "title": "File Watcher",
+    "topic": "I/O & NIO",
+    "difficulty": "Medium",
+    "statement": "Detect create/modify/delete events.",
+    "inputFormat": "event",
+    "outputFormat": "Detected event",
+    "examples": [
+      {"input": "CREATE", "output": "Detected CREATE"}
+    ],
+    "testCases": [
+      {"input": "MODIFY", "expectedOutput": "Detected MODIFY", "hidden": false},
+      {"input": "DELETE", "expectedOutput": "Detected DELETE", "hidden": true}
+    ]
+  },
+  {
+    "id": "serialization-serializable",
+    "title": "Serializable vs Externalizable",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "statement": "Externalizable provides manual control.",
+    "inputFormat": "type",
+    "outputFormat": "manual or auto",
+    "examples": [
+      {"input": "Externalizable", "output": "manual"}
+    ],
+    "testCases": [
+      {"input": "Serializable", "expectedOutput": "auto", "hidden": false},
+      {"input": "Externalizable", "expectedOutput": "manual", "hidden": true}
+    ]
+  },
+  {
+    "id": "serialization-transient",
+    "title": "Transient Field",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "statement": "Transient field is not serialized.",
+    "inputFormat": "field",
+    "outputFormat": "skipped",
+    "examples": [
+      {"input": "password", "output": "skipped"}
+    ],
+    "testCases": [
+      {"input": "token", "expectedOutput": "skipped", "hidden": false},
+      {"input": "secret", "expectedOutput": "skipped", "hidden": true}
+    ]
+  },
+  {
+    "id": "serialization-deep-copy",
+    "title": "Deep vs Shallow Copy",
+    "topic": "Serialization",
+    "difficulty": "Easy",
+    "statement": "Deep copy does not share references.",
+    "inputFormat": "copyType",
+    "outputFormat": "shared or not-shared",
+    "examples": [
+      {"input": "deep", "output": "not-shared"}
+    ],
+    "testCases": [
+      {"input": "shallow", "expectedOutput": "shared", "hidden": false},
+      {"input": "deep", "expectedOutput": "not-shared", "hidden": true}
+    ]
+  },
+  {
+    "id": "patterns-singleton",
+    "title": "Singleton",
+    "topic": "Design Patterns",
+    "difficulty": "Easy",
+    "statement": "Ensure one instance is created.",
+    "inputFormat": "calls",
+    "outputFormat": "1",
+    "examples": [
+      {"input": "3", "output": "1"}
+    ],
+    "testCases": [
+      {"input": "2", "expectedOutput": "1", "hidden": false},
+      {"input": "5", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "patterns-factory",
+    "title": "Factory Patterns",
+    "topic": "Design Patterns",
+    "difficulty": "Easy",
+    "statement": "Create object based on type.",
+    "inputFormat": "type",
+    "outputFormat": "Created type",
+    "examples": [
+      {"input": "car", "output": "Created car"}
+    ],
+    "testCases": [
+      {"input": "bike", "expectedOutput": "Created bike", "hidden": false},
+      {"input": "truck", "expectedOutput": "Created truck", "hidden": true}
+    ]
+  },
+  {
+    "id": "patterns-strategy",
+    "title": "Strategy Pattern",
+    "topic": "Design Patterns",
+    "difficulty": "Easy",
+    "statement": "Swap behavior at runtime.",
+    "inputFormat": "strategy",
+    "outputFormat": "Applied strategy",
+    "examples": [
+      {"input": "fast", "output": "Applied fast"}
+    ],
+    "testCases": [
+      {"input": "safe", "expectedOutput": "Applied safe", "hidden": false},
+      {"input": "fast", "expectedOutput": "Applied fast", "hidden": true}
+    ]
+  },
+  {
+    "id": "patterns-builder",
+    "title": "Builder Pattern",
+    "topic": "Design Patterns",
+    "difficulty": "Easy",
+    "statement": "Build complex object step by step.",
+    "inputFormat": "fields",
+    "outputFormat": "Built object",
+    "examples": [
+      {"input": "name=Tom,age=20", "output": "Built Tom 20"}
+    ],
+    "testCases": [
+      {"input": "name=Amy,age=30", "expectedOutput": "Built Amy 30", "hidden": false},
+      {"input": "name=Sam,age=40", "expectedOutput": "Built Sam 40", "hidden": true}
+    ]
+  },
+  {
+    "id": "reflection-annotation",
+    "title": "Custom Annotation",
+    "topic": "Reflection & Annotations",
+    "difficulty": "Easy",
+    "statement": "Read annotation value at runtime.",
+    "inputFormat": "value",
+    "outputFormat": "Annotation: value",
+    "examples": [
+      {"input": "demo", "output": "Annotation: demo"}
+    ],
+    "testCases": [
+      {"input": "test", "expectedOutput": "Annotation: test", "hidden": false},
+      {"input": "sample", "expectedOutput": "Annotation: sample", "hidden": true}
+    ]
+  },
+  {
+    "id": "reflection-invoke",
+    "title": "Invoke Method by Name",
+    "topic": "Reflection & Annotations",
+    "difficulty": "Easy",
+    "statement": "Invoke method dynamically and return result.",
+    "inputFormat": "methodName arg",
+    "outputFormat": "result",
+    "examples": [
+      {"input": "upper hello", "output": "HELLO"}
+    ],
+    "testCases": [
+      {"input": "lower HELLO", "expectedOutput": "hello", "hidden": false},
+      {"input": "upper java", "expectedOutput": "JAVA", "hidden": true}
+    ]
+  },
+  {
+    "id": "datetime-format-parse",
+    "title": "Format and Parse DateTime",
+    "topic": "Date/Time API",
+    "difficulty": "Easy",
+    "statement": "Format LocalDateTime as yyyy-MM-dd.",
+    "inputFormat": "yyyy-MM-ddTHH:mm",
+    "outputFormat": "yyyy-MM-dd",
+    "examples": [
+      {"input": "2024-01-02T10:00", "output": "2024-01-02"}
+    ],
+    "testCases": [
+      {"input": "2025-12-31T23:59", "expectedOutput": "2025-12-31", "hidden": false},
+      {"input": "2026-02-09T09:00", "expectedOutput": "2026-02-09", "hidden": true}
+    ]
+  },
+  {
+    "id": "datetime-timezone",
+    "title": "Time Zone Conversion",
+    "topic": "Date/Time API",
+    "difficulty": "Easy",
+    "statement": "Convert UTC hour to IST (UTC+5:30).",
+    "inputFormat": "hour",
+    "outputFormat": "hour",
+    "examples": [
+      {"input": "0", "output": "5"}
+    ],
+    "testCases": [
+      {"input": "10", "expectedOutput": "15", "hidden": false},
+      {"input": "20", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "networking-echo",
+    "title": "TCP Echo",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "statement": "Echo back the same message.",
+    "inputFormat": "message",
+    "outputFormat": "same message",
+    "examples": [
+      {"input": "hi", "output": "hi"}
+    ],
+    "testCases": [
+      {"input": "hello", "expectedOutput": "hello", "hidden": false},
+      {"input": "java", "expectedOutput": "java", "hidden": true}
+    ]
+  },
+  {
+    "id": "networking-http-get",
+    "title": "HTTP GET",
+    "topic": "Networking",
+    "difficulty": "Easy",
+    "statement": "Return status code for a URL.",
+    "inputFormat": "url",
+    "outputFormat": "status code",
+    "examples": [
+      {"input": "http://example.com", "output": "200"}
+    ],
+    "testCases": [
+      {"input": "http://example.com", "expectedOutput": "200", "hidden": false},
+      {"input": "http://example.org", "expectedOutput": "200", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-complexity-nested",
+    "title": "Complexity of Nested Loop",
+    "topic": "Complexity",
+    "difficulty": "Easy",
+    "statement": "Return time complexity of two nested loops.",
+    "inputFormat": "n",
+    "outputFormat": "O(n^2)",
+    "examples": [
+      {"input": "n", "output": "O(n^2)"}
+    ],
+    "testCases": [
+      {"input": "n", "expectedOutput": "O(n^2)", "hidden": false},
+      {"input": "n", "expectedOutput": "O(n^2)", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-complexity-recursion",
+    "title": "Recursion vs Iteration",
+    "topic": "Complexity",
+    "difficulty": "Easy",
+    "statement": "Compare space usage of recursion vs iteration.",
+    "inputFormat": "type",
+    "outputFormat": "more space or less space",
+    "examples": [
+      {"input": "recursion", "output": "more space"}
+    ],
+    "testCases": [
+      {"input": "iteration", "expectedOutput": "less space", "hidden": false},
+      {"input": "recursion", "expectedOutput": "more space", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-recursion-factorial",
+    "title": "Factorial",
+    "topic": "Recursion",
+    "difficulty": "Easy",
+    "statement": "Compute n! recursively.",
+    "inputFormat": "n",
+    "outputFormat": "factorial",
+    "examples": [
+      {"input": "5", "output": "120"}
+    ],
+    "testCases": [
+      {"input": "4", "expectedOutput": "24", "hidden": false},
+      {"input": "0", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-recursion-fibonacci",
+    "title": "Fibonacci Recursion",
+    "topic": "Recursion",
+    "difficulty": "Easy",
+    "statement": "Return nth Fibonacci number.",
+    "inputFormat": "n",
+    "outputFormat": "value",
+    "examples": [
+      {"input": "6", "output": "8"}
+    ],
+    "testCases": [
+      {"input": "7", "expectedOutput": "13", "hidden": false},
+      {"input": "1", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-search-first-last",
+    "title": "First and Last Occurrence",
+    "topic": "Searching",
+    "difficulty": "Easy",
+    "statement": "Find first and last occurrence of target in sorted array.",
+    "inputFormat": "array\ntarget",
+    "outputFormat": "first last",
+    "examples": [
+      {"input": "1 2 2 2 3\n2", "output": "1 3"}
+    ],
+    "testCases": [
+      {"input": "1 1 1\n1", "expectedOutput": "0 2", "hidden": false},
+      {"input": "1 2 3\n4", "expectedOutput": "-1 -1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-search-rotated",
+    "title": "Search Rotated Array",
+    "topic": "Searching",
+    "difficulty": "Medium",
+    "statement": "Find index of target in rotated sorted array.",
+    "inputFormat": "array\ntarget",
+    "outputFormat": "index",
+    "examples": [
+      {"input": "4 5 6 7 0 1 2\n0", "output": "4"}
+    ],
+    "testCases": [
+      {"input": "6 7 1 2 3 4 5\n3", "expectedOutput": "4", "hidden": false},
+      {"input": "3 4 5 1 2\n2", "expectedOutput": "4", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-sort-merge",
+    "title": "Merge Sort",
+    "topic": "Sorting",
+    "difficulty": "Medium",
+    "statement": "Sort array using merge sort.",
+    "inputFormat": "array",
+    "outputFormat": "sorted array",
+    "examples": [
+      {"input": "3 1 2", "output": "1 2 3"}
+    ],
+    "testCases": [
+      {"input": "5 4 3 2 1", "expectedOutput": "1 2 3 4 5", "hidden": false},
+      {"input": "2 2 1", "expectedOutput": "1 2 2", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-sort-quick",
+    "title": "Quick Sort",
+    "topic": "Sorting",
+    "difficulty": "Medium",
+    "statement": "Sort array using quick sort.",
+    "inputFormat": "array",
+    "outputFormat": "sorted array",
+    "examples": [
+      {"input": "9 3 7", "output": "3 7 9"}
+    ],
+    "testCases": [
+      {"input": "4 1 2", "expectedOutput": "1 2 4", "hidden": false},
+      {"input": "10 0", "expectedOutput": "0 10", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-list-reverse",
+    "title": "Reverse Linked List",
+    "topic": "Linked List",
+    "difficulty": "Easy",
+    "statement": "Reverse a singly linked list.",
+    "inputFormat": "list",
+    "outputFormat": "reversed list",
+    "examples": [
+      {"input": "1 2 3", "output": "3 2 1"}
+    ],
+    "testCases": [
+      {"input": "4 5", "expectedOutput": "5 4", "hidden": false},
+      {"input": "1", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-list-cycle",
+    "title": "Detect Cycle",
+    "topic": "Linked List",
+    "difficulty": "Easy",
+    "statement": "Detect cycle using Floyd's algorithm.",
+    "inputFormat": "hasCycle",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "1", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "0", "expectedOutput": "false", "hidden": false},
+      {"input": "1", "expectedOutput": "true", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-list-palindrome",
+    "title": "Palindrome Linked List",
+    "topic": "Linked List",
+    "difficulty": "Easy",
+    "statement": "Check if linked list is palindrome.",
+    "inputFormat": "list",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "1 2 1", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "1 2 3", "expectedOutput": "false", "hidden": false},
+      {"input": "7 7", "expectedOutput": "true", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-stack-parentheses",
+    "title": "Balanced Parentheses",
+    "topic": "Stack & Queue",
+    "difficulty": "Easy",
+    "statement": "Check if parentheses are balanced.",
+    "inputFormat": "string",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "()[]{}", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "(]", "expectedOutput": "false", "hidden": false},
+      {"input": "{[()]}", "expectedOutput": "true", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-queue-using-stacks",
+    "title": "Queue Using Stacks",
+    "topic": "Stack & Queue",
+    "difficulty": "Medium",
+    "statement": "Implement queue using two stacks.",
+    "inputFormat": "operations",
+    "outputFormat": "dequeue order",
+    "examples": [
+      {"input": "enq 1,enq 2,deq", "output": "1"}
+    ],
+    "testCases": [
+      {"input": "enq 3,enq 4,deq", "expectedOutput": "3", "hidden": false},
+      {"input": "enq 5,deq", "expectedOutput": "5", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-sliding-window-max",
+    "title": "Sliding Window Maximum",
+    "topic": "Stack & Queue",
+    "difficulty": "Medium",
+    "statement": "Find max of each window of size k.",
+    "inputFormat": "array\nk",
+    "outputFormat": "max values",
+    "examples": [
+      {"input": "1 3 -1 -3 5 3 6 7\n3", "output": "3 3 5 5 6 7"}
+    ],
+    "testCases": [
+      {"input": "2 1 3\n2", "expectedOutput": "2 3", "hidden": false},
+      {"input": "4 4 4\n1", "expectedOutput": "4 4 4", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-hashing-two-sum",
+    "title": "Two Sum",
+    "topic": "Hashing",
+    "difficulty": "Easy",
+    "statement": "Find indices of two numbers summing to target.",
+    "inputFormat": "array\ntarget",
+    "outputFormat": "i j",
+    "examples": [
+      {"input": "2 7 11 15\n9", "output": "0 1"}
+    ],
+    "testCases": [
+      {"input": "3 2 4\n6", "expectedOutput": "1 2", "hidden": false},
+      {"input": "1 5 1\n2", "expectedOutput": "0 2", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-hashing-longest-consecutive",
+    "title": "Longest Consecutive Sequence",
+    "topic": "Hashing",
+    "difficulty": "Medium",
+    "statement": "Find length of longest consecutive sequence.",
+    "inputFormat": "array",
+    "outputFormat": "length",
+    "examples": [
+      {"input": "100 4 200 1 3 2", "output": "4"}
+    ],
+    "testCases": [
+      {"input": "1 2 0 1", "expectedOutput": "3", "hidden": false},
+      {"input": "9", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-two-pointers",
+    "title": "Pair Sum Sorted",
+    "topic": "Two Pointers",
+    "difficulty": "Easy",
+    "statement": "Find pair sum in sorted array.",
+    "inputFormat": "array\ntarget",
+    "outputFormat": "i j",
+    "examples": [
+      {"input": "1 2 3 4\n5", "output": "0 3"}
+    ],
+    "testCases": [
+      {"input": "2 7 11 15\n9", "expectedOutput": "0 1", "hidden": false},
+      {"input": "1 1 2 3\n4", "expectedOutput": "1 3", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-sliding-longest-substring",
+    "title": "Longest Substring Without Repeats",
+    "topic": "Two Pointers",
+    "difficulty": "Medium",
+    "statement": "Find length of longest substring without repeating chars.",
+    "inputFormat": "string",
+    "outputFormat": "length",
+    "examples": [
+      {"input": "abcabcbb", "output": "3"}
+    ],
+    "testCases": [
+      {"input": "bbbbb", "expectedOutput": "1", "hidden": false},
+      {"input": "pwwkew", "expectedOutput": "3", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-tree-traversals",
+    "title": "Tree Traversals",
+    "topic": "Trees",
+    "difficulty": "Easy",
+    "statement": "Return inorder traversal of a binary tree.",
+    "inputFormat": "tree as array",
+    "outputFormat": "inorder",
+    "examples": [
+      {"input": "1 2 3", "output": "2 1 3"}
+    ],
+    "testCases": [
+      {"input": "4 2 5 1 3", "expectedOutput": "1 2 3 4 5", "hidden": false},
+      {"input": "2 1", "expectedOutput": "1 2", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-tree-lca",
+    "title": "LCA in BST",
+    "topic": "Trees",
+    "difficulty": "Medium",
+    "statement": "Find LCA of two nodes in BST.",
+    "inputFormat": "bst array\nnode1 node2",
+    "outputFormat": "lca",
+    "examples": [
+      {"input": "6 2 8 0 4 7 9\n2 8", "output": "6"}
+    ],
+    "testCases": [
+      {"input": "6 2 8 0 4 7 9\n2 4", "expectedOutput": "2", "hidden": false},
+      {"input": "5 3 6 2 4\n2 4", "expectedOutput": "3", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-tree-level-order",
+    "title": "Level Order Traversal",
+    "topic": "Trees",
+    "difficulty": "Easy",
+    "statement": "Return BFS traversal.",
+    "inputFormat": "tree array",
+    "outputFormat": "level order",
+    "examples": [
+      {"input": "1 2 3", "output": "1 2 3"}
+    ],
+    "testCases": [
+      {"input": "3 9 20 null null 15 7", "expectedOutput": "3 9 20 15 7", "hidden": false},
+      {"input": "1", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-heaps-k-largest",
+    "title": "K Largest Elements",
+    "topic": "Heaps",
+    "difficulty": "Medium",
+    "statement": "Find k largest elements.",
+    "inputFormat": "array\nk",
+    "outputFormat": "k largest",
+    "examples": [
+      {"input": "3 1 5 2 4\n2", "output": "5 4"}
+    ],
+    "testCases": [
+      {"input": "1 2 3 4\n3", "expectedOutput": "4 3 2", "hidden": false},
+      {"input": "7 7 7\n1", "expectedOutput": "7", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-heaps-median-stream",
+    "title": "Median of Stream",
+    "topic": "Heaps",
+    "difficulty": "Medium",
+    "statement": "Return median after each insert.",
+    "inputFormat": "sequence",
+    "outputFormat": "medians",
+    "examples": [
+      {"input": "1 2 3", "output": "1 1.5 2"}
+    ],
+    "testCases": [
+      {"input": "5 15 1 3", "expectedOutput": "5 10 5 4", "hidden": false},
+      {"input": "2 4", "expectedOutput": "2 3", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-graph-bfs-dfs",
+    "title": "BFS and DFS",
+    "topic": "Graphs",
+    "difficulty": "Medium",
+    "statement": "Return BFS traversal from node 0.",
+    "inputFormat": "adj list",
+    "outputFormat": "bfs order",
+    "examples": [
+      {"input": "0:1,2;1:2;2:0,3;3:3", "output": "0 1 2 3"}
+    ],
+    "testCases": [
+      {"input": "0:1;1:2;2:", "expectedOutput": "0 1 2", "hidden": false},
+      {"input": "0:2;2:3;3:", "expectedOutput": "0 2 3", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-graph-cycle",
+    "title": "Detect Cycle",
+    "topic": "Graphs",
+    "difficulty": "Medium",
+    "statement": "Detect cycle in directed graph.",
+    "inputFormat": "edges",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "0->1,1->2,2->0", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "0->1,1->2", "expectedOutput": "false", "hidden": false},
+      {"input": "1->1", "expectedOutput": "true", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-graph-dijkstra",
+    "title": "Dijkstra Shortest Path",
+    "topic": "Graphs",
+    "difficulty": "Medium",
+    "statement": "Return shortest distance from node 0 to node n-1.",
+    "inputFormat": "edges with weights",
+    "outputFormat": "distance",
+    "examples": [
+      {"input": "0-1:4,0-2:1,2-1:2,1-3:1", "output": "4"}
+    ],
+    "testCases": [
+      {"input": "0-1:5,0-2:2,2-3:1,1-3:1", "expectedOutput": "3", "hidden": false},
+      {"input": "0-1:1", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-greedy-activity",
+    "title": "Activity Selection",
+    "topic": "Greedy",
+    "difficulty": "Medium",
+    "statement": "Select max non-overlapping activities.",
+    "inputFormat": "start-end pairs",
+    "outputFormat": "count",
+    "examples": [
+      {"input": "1-2 3-4 0-6 5-7 8-9", "output": "4"}
+    ],
+    "testCases": [
+      {"input": "1-3 2-5 4-6", "expectedOutput": "2", "hidden": false},
+      {"input": "1-2 2-3 3-4", "expectedOutput": "3", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-greedy-min-coins",
+    "title": "Minimum Coins",
+    "topic": "Greedy",
+    "difficulty": "Easy",
+    "statement": "Find minimum coins for amount using 1,5,10,25.",
+    "inputFormat": "amount",
+    "outputFormat": "coin count",
+    "examples": [
+      {"input": "37", "output": "4"}
+    ],
+    "testCases": [
+      {"input": "30", "expectedOutput": "2", "hidden": false},
+      {"input": "1", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-backtracking-nqueens",
+    "title": "N-Queens",
+    "topic": "Backtracking",
+    "difficulty": "Hard",
+    "statement": "Return number of solutions for N-Queens.",
+    "inputFormat": "n",
+    "outputFormat": "count",
+    "examples": [
+      {"input": "4", "output": "2"}
+    ],
+    "testCases": [
+      {"input": "1", "expectedOutput": "1", "hidden": false},
+      {"input": "5", "expectedOutput": "10", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-backtracking-permutations",
+    "title": "Permutations",
+    "topic": "Backtracking",
+    "difficulty": "Medium",
+    "statement": "Return count of permutations of n.",
+    "inputFormat": "n",
+    "outputFormat": "n!",
+    "examples": [
+      {"input": "3", "output": "6"}
+    ],
+    "testCases": [
+      {"input": "4", "expectedOutput": "24", "hidden": false},
+      {"input": "5", "expectedOutput": "120", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-bit-single-number",
+    "title": "Single Number",
+    "topic": "Bit Manipulation",
+    "difficulty": "Easy",
+    "statement": "Find element appearing once when others appear twice.",
+    "inputFormat": "array",
+    "outputFormat": "single number",
+    "examples": [
+      {"input": "2 2 1", "output": "1"}
+    ],
+    "testCases": [
+      {"input": "4 1 2 1 2", "expectedOutput": "4", "hidden": false},
+      {"input": "7 7 8", "expectedOutput": "8", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-bit-count",
+    "title": "Count Set Bits",
+    "topic": "Bit Manipulation",
+    "difficulty": "Easy",
+    "statement": "Count number of set bits in n.",
+    "inputFormat": "n",
+    "outputFormat": "count",
+    "examples": [
+      {"input": "5", "output": "2"}
+    ],
+    "testCases": [
+      {"input": "7", "expectedOutput": "3", "hidden": false},
+      {"input": "8", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-dp-knapsack",
+    "title": "0/1 Knapsack",
+    "topic": "Dynamic Programming",
+    "difficulty": "Medium",
+    "statement": "Return max value for given capacity.",
+    "inputFormat": "values\nweights\ncapacity",
+    "outputFormat": "max value",
+    "examples": [
+      {"input": "60 100 120\n10 20 30\n50", "output": "220"}
+    ],
+    "testCases": [
+      {"input": "10 40 30\n5 4 6\n10", "expectedOutput": "70", "hidden": false},
+      {"input": "20 5\n10 5\n10", "expectedOutput": "20", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-dp-lcs",
+    "title": "Longest Common Subsequence",
+    "topic": "Dynamic Programming",
+    "difficulty": "Medium",
+    "statement": "Return length of LCS.",
+    "inputFormat": "s1\ns2",
+    "outputFormat": "length",
+    "examples": [
+      {"input": "abcde\nace", "output": "3"}
+    ],
+    "testCases": [
+      {"input": "abc\nabc", "expectedOutput": "3", "hidden": false},
+      {"input": "abc\ndef", "expectedOutput": "0", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-dp-lis",
+    "title": "Longest Increasing Subsequence",
+    "topic": "Dynamic Programming",
+    "difficulty": "Medium",
+    "statement": "Return length of LIS.",
+    "inputFormat": "array",
+    "outputFormat": "length",
+    "examples": [
+      {"input": "10 9 2 5 3 7 101 18", "output": "4"}
+    ],
+    "testCases": [
+      {"input": "0 1 0 3 2 3", "expectedOutput": "4", "hidden": false},
+      {"input": "7 7 7 7", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-advanced-trie",
+    "title": "Trie Insert/Search",
+    "topic": "Advanced Structures",
+    "difficulty": "Medium",
+    "statement": "Insert word and search it.",
+    "inputFormat": "word",
+    "outputFormat": "true or false",
+    "examples": [
+      {"input": "apple", "output": "true"}
+    ],
+    "testCases": [
+      {"input": "banana", "expectedOutput": "true", "hidden": false},
+      {"input": "cat", "expectedOutput": "true", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-advanced-union-find",
+    "title": "Union-Find",
+    "topic": "Advanced Structures",
+    "difficulty": "Medium",
+    "statement": "Return number of connected components.",
+    "inputFormat": "n\nedges",
+    "outputFormat": "components",
+    "examples": [
+      {"input": "5\n0-1,1-2,3-4", "output": "2"}
+    ],
+    "testCases": [
+      {"input": "3\n0-1", "expectedOutput": "2", "hidden": false},
+      {"input": "4\n0-1,1-2,2-3", "expectedOutput": "1", "hidden": true}
+    ]
+  },
+  {
+    "id": "testing-junit",
+    "title": "JUnit Basics",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "statement": "Write tests for isPrime and reverseString.",
+    "inputFormat": "function",
+    "outputFormat": "tests pass",
+    "examples": [
+      {"input": "isPrime(7)", "output": "pass"}
+    ],
+    "testCases": [
+      {"input": "reverseString('abc')", "expectedOutput": "pass", "hidden": false},
+      {"input": "isPrime(1)", "expectedOutput": "pass", "hidden": true}
+    ]
+  },
+  {
+    "id": "testing-parameterized",
+    "title": "Parameterized Tests",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "statement": "Test palindrome with multiple inputs.",
+    "inputFormat": "testcases",
+    "outputFormat": "all pass",
+    "examples": [
+      {"input": "madam,racecar", "output": "pass"}
+    ],
+    "testCases": [
+      {"input": "level,hello", "expectedOutput": "pass", "hidden": false},
+      {"input": "noon", "expectedOutput": "pass", "hidden": true}
+    ]
+  },
+  {
+    "id": "testing-mocking",
+    "title": "Mocking Basics",
+    "topic": "Testing",
+    "difficulty": "Easy",
+    "statement": "Mock dependency and verify interaction.",
+    "inputFormat": "service",
+    "outputFormat": "verified",
+    "examples": [
+      {"input": "userService", "output": "verified"}
+    ],
+    "testCases": [
+      {"input": "orderService", "expectedOutput": "verified", "hidden": false},
+      {"input": "emailService", "expectedOutput": "verified", "hidden": true}
+    ]
+  },
+  {
+    "id": "project-student-system",
+    "title": "Student Management System",
+    "topic": "Mini Projects",
+    "difficulty": "Medium",
+    "statement": "CRUD for students with in-memory list.",
+    "inputFormat": "commands",
+    "outputFormat": "final list",
+    "examples": [
+      {"input": "ADD Ann 90\nADD Bob 80\nLIST", "output": "Ann:90 Bob:80"}
+    ],
+    "testCases": [
+      {"input": "ADD Max 75\nLIST", "expectedOutput": "Max:75", "hidden": false},
+      {"input": "ADD Eva 88\nADD Tom 70\nLIST", "expectedOutput": "Eva:88 Tom:70", "hidden": true}
+    ]
+  },
+  {
+    "id": "project-library-system",
+    "title": "Library Management System",
+    "topic": "Mini Projects",
+    "difficulty": "Medium",
+    "statement": "Manage books: add, lend, return.",
+    "inputFormat": "commands",
+    "outputFormat": "available books",
+    "examples": [
+      {"input": "ADD BookA\nADD BookB\nLEND BookA\nLIST", "output": "BookB"}
+    ],
+    "testCases": [
+      {"input": "ADD Book1\nLIST", "expectedOutput": "Book1", "hidden": false},
+      {"input": "ADD Book1\nLEND Book1\nLIST", "expectedOutput": "", "hidden": true}
+    ]
+  },
+  {
+    "id": "project-banking-app",
+    "title": "Banking Application",
+    "topic": "Mini Projects",
+    "difficulty": "Medium",
+    "statement": "Support create account and transfer.",
+    "inputFormat": "commands",
+    "outputFormat": "balances",
+    "examples": [
+      {"input": "CREATE A 100\nCREATE B 50\nTRANSFER A B 30\nLIST", "output": "A:70 B:80"}
+    ],
+    "testCases": [
+      {"input": "CREATE X 40\nTRANSFER X X 10\nLIST", "expectedOutput": "X:40", "hidden": false},
+      {"input": "CREATE A 10\nCREATE B 0\nTRANSFER A B 5\nLIST", "expectedOutput": "A:5 B:5", "hidden": true}
+    ]
+  },
+  {
+    "id": "project-inventory-system",
+    "title": "Inventory System",
+    "topic": "Mini Projects",
+    "difficulty": "Medium",
+    "statement": "Manage item stock add/remove.",
+    "inputFormat": "commands",
+    "outputFormat": "stock",
+    "examples": [
+      {"input": "ADD Pen 10\nREMOVE Pen 3\nLIST", "output": "Pen:7"}
+    ],
+    "testCases": [
+      {"input": "ADD Book 5\nLIST", "expectedOutput": "Book:5", "hidden": false},
+      {"input": "ADD Book 5\nREMOVE Book 5\nLIST", "expectedOutput": "Book:0", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-recursion-subsets",
+    "title": "Subsets of Array",
+    "topic": "Recursion",
+    "difficulty": "Medium",
+    "statement": "Return number of subsets for n elements.",
+    "inputFormat": "n",
+    "outputFormat": "2^n",
+    "examples": [
+      {"input": "3", "output": "8"}
+    ],
+    "testCases": [
+      {"input": "4", "expectedOutput": "16", "hidden": false},
+      {"input": "1", "expectedOutput": "2", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-sort-counting",
+    "title": "Counting Sort",
+    "topic": "Sorting",
+    "difficulty": "Medium",
+    "statement": "Sort array using counting sort.",
+    "inputFormat": "array",
+    "outputFormat": "sorted array",
+    "examples": [
+      {"input": "4 2 2 8 3 3 1", "output": "1 2 2 3 3 4 8"}
+    ],
+    "testCases": [
+      {"input": "1 4 1 2 7 5 2", "expectedOutput": "1 1 2 2 4 5 7", "hidden": false},
+      {"input": "3 3 3", "expectedOutput": "3 3 3", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-dp-coin-change",
+    "title": "Coin Change",
+    "topic": "Dynamic Programming",
+    "difficulty": "Medium",
+    "statement": "Find minimum coins to make amount using coins 1,2,5.",
+    "inputFormat": "amount",
+    "outputFormat": "min coins",
+    "examples": [
+      {"input": "11", "output": "3"}
+    ],
+    "testCases": [
+      {"input": "3", "expectedOutput": "2", "hidden": false},
+      {"input": "7", "expectedOutput": "2", "hidden": true}
+    ]
+  },
+  {
+    "id": "dsa-heaps-k-smallest",
+    "title": "K Smallest Elements",
+    "topic": "Heaps",
+    "difficulty": "Medium",
+    "statement": "Find k smallest elements.",
+    "inputFormat": "array\nk",
+    "outputFormat": "k smallest",
+    "examples": [
+      {"input": "7 10 4 3 20 15\n3", "output": "3 4 7"}
+    ],
+    "testCases": [
+      {"input": "1 2 3 4\n2", "expectedOutput": "1 2", "hidden": false},
+      {"input": "9 8 7\n1", "expectedOutput": "7", "hidden": true}
+    ]
+  },
+  {
+    "id": "project-url-shortener",
+    "title": "URL Shortener",
+    "topic": "Mini Projects",
+    "difficulty": "Medium",
+    "statement": "Generate short code and resolve back to original URL.",
+    "inputFormat": "commands",
+    "outputFormat": "resolved URL",
+    "examples": [
+      {"input": "SHORTEN https://example.com\nRESOLVE abc", "output": "https://example.com"}
+    ],
+    "testCases": [
+      {"input": "SHORTEN https://a.com\nRESOLVE a1", "expectedOutput": "https://a.com", "hidden": false},
+      {"input": "SHORTEN https://b.com\nRESOLVE b1", "expectedOutput": "https://b.com", "hidden": true}
+    ]
+  },
+  {
+    "id": "project-task-scheduler",
+    "title": "Task Scheduler",
+    "topic": "Mini Projects",
+    "difficulty": "Medium",
+    "statement": "Schedule tasks with delays and output execution order.",
+    "inputFormat": "task:delay list",
+    "outputFormat": "execution order",
+    "examples": [
+      {"input": "A:3 B:1 C:2", "output": "B C A"}
+    ],
+    "testCases": [
+      {"input": "T1:2 T2:1", "expectedOutput": "T2 T1", "hidden": false},
+      {"input": "X:1 Y:1", "expectedOutput": "X Y", "hidden": true}
+    ]
+  },
+  {
+    "id": "project-lru-cache",
+    "title": "LRU Cache System",
+    "topic": "Mini Projects",
+    "difficulty": "Medium",
+    "statement": "Implement LRU cache with capacity 2 and return final state.",
+    "inputFormat": "sequence",
+    "outputFormat": "cache state",
+    "examples": [
+      {"input": "1 2 1 3", "output": "1 3"}
+    ],
+    "testCases": [
+      {"input": "1 2 3", "expectedOutput": "2 3", "hidden": false},
+      {"input": "2 2 2", "expectedOutput": "2", "hidden": true}
+    ]
+  }
+]

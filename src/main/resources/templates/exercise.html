@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="${exercise.title}"></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 24px; background: #f4f6fb; }
+        .container { max-width: 100%; margin: 0 auto; }
+        .card { background: #fff; padding: 22px; border-radius: 14px; box-shadow: 0 6px 16px rgba(0,0,0,0.08); margin-bottom: 18px; }
+        pre { background: #f3f3f7; padding: 12px; border-radius: 8px; }
+        textarea { width: 100%; height: 100%; min-height: 420px; box-sizing: border-box; font-family: "Consolas", "Courier New", monospace; font-size: 14px; background: #0f172a; color: #f8fafc; padding: 14px; border-radius: 10px; border: 1px solid #334155; }
+        .inline { display: inline-block; margin-right: 8px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+        .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; align-items: start; }
+        .code-actions { display: flex; gap: 10px; margin-bottom: 10px; }
+        .code-actions button { margin: 0; }
+        .badge { padding: 4px 10px; background: #eef; border-radius: 10px; font-size: 12px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 8px; border-bottom: 1px solid #ddd; text-align: left; }
+        .success { color: #1a7f37; }
+        .fail { color: #b42318; }
+        button { background: #2563eb; color: #fff; border: none; padding: 10px 16px; border-radius: 8px; cursor: pointer; }
+        button:hover { background: #1d4ed8; }
+        .back-button { display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 8px; background: #e5e7eb; color: #111827; text-decoration: none; font-weight: 600; }
+        .back-button:hover { background: #d1d5db; }
+        .code-card { display: flex; flex-direction: column; height: 100%; }
+        .code-area { flex: 1; display: flex; flex-direction: column; }
+        .header-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+        .title-row { display: flex; align-items: center; gap: 12px; }
+        .title-row h2 { margin: 0; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="two-col">
+        <div class="card">
+            <div class="title-row">
+                <a class="back-button" th:href="@{'/'(userId=${userId})}">← Back</a>
+                <h2 th:text="${exercise.title}"></h2>
+            </div>
+            <p><span class="badge" th:text="${exercise.topic}"></span></p>
+            <p th:text="'Difficulty: ' + ${exercise.difficulty}"></p>
+            <p th:text="${exercise.statement}"></p>
+            <div class="grid">
+                <div>
+                    <h4>Input Format</h4>
+                    <pre th:text="${exercise.inputFormat}"></pre>
+                </div>
+                <div>
+                    <h4>Output Format</h4>
+                    <pre th:text="${exercise.outputFormat}"></pre>
+                </div>
+            </div>
+            <div>
+                <h3>Examples</h3>
+                <table>
+                    <thead>
+                    <tr><th>Input</th><th>Output</th></tr>
+                    </thead>
+                    <tbody>
+                    <tr th:each="ex : ${exercise.examples}">
+                        <td><pre th:text="${ex.input}"></pre></td>
+                        <td><pre th:text="${ex.output}"></pre></td>
+                    </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="card code-card">
+            <div class="header-row">
+                <h3>Submit Java Code</h3>
+                <div class="code-actions">
+                    <form th:action="@{'/exercises/' + ${exercise.id} + '/save-code'(userId=${userId})}" method="post">
+                        <textarea name="code" style="display:none" th:text="${codeValue}"></textarea>
+                        <button type="submit">Save</button>
+                    </form>
+                    <form th:action="@{'/exercises/' + ${exercise.id} + '/submit-code'(userId=${userId})}" method="post">
+                        <textarea name="code" style="display:none" th:text="${codeValue}"></textarea>
+                        <button type="submit">Compile & Run</button>
+                    </form>
+                </div>
+            </div>
+            <p>Provide a <strong>public class Main</strong> with <strong>main</strong> method. Input is via stdin.</p>
+            <p th:if="${codeSavedAt != null}" th:text="'Last saved: ' + ${#temporals.format(codeSavedAt, 'yyyy-MM-dd HH:mm:ss')}"></p>
+            <form class="code-area" th:action="@{'/exercises/' + ${exercise.id} + '/submit-code'(userId=${userId})}" method="post">
+                <textarea name="code" placeholder="Paste Java code here" th:text="${codeValue}"></textarea>
+            </form>
+            <details class="card" style="margin-top: 16px;">
+                <summary><strong>Suggested Approach & Code</strong></summary>
+                <h4>Suggested Approach</h4>
+                <p th:text="${suggestion}"></p>
+                <h4>Suggested Code</h4>
+                <pre th:text="${suggestedCode}"></pre>
+            </details>
+            <div th:if="${codeResult != null}">
+                <div th:if="${!codeResult.compiled}">
+                    <h4>Compilation Failed</h4>
+                    <pre th:text="${codeResult.compileOutput}"></pre>
+                </div>
+                <div th:if="${codeResult.compiled}">
+                    <h4 th:text="'Score: ' + ${codeResult.score} + '%'" ></h4>
+                    <table>
+                        <thead>
+                        <tr><th>Input</th><th>Expected</th><th>Actual</th><th>Status</th></tr>
+                        </thead>
+                        <tbody>
+                        <tr th:each="r : ${codeResult.results}">
+                            <td><pre th:text="${r.input}"></pre></td>
+                            <td><pre th:text="${r.expectedOutput}"></pre></td>
+                            <td><pre th:text="${r.actualOutput}"></pre></td>
+                            <td th:text="${r.passed ? 'PASS' : 'FAIL'}" th:classappend="${r.passed} ? 'success' : 'fail'"></td>
+                        </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+</body>
+</html>

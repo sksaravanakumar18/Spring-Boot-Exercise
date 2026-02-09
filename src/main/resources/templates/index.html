@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Core Java Practice</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 24px; background: #f7f7fb; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        .card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin-bottom: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+        .badge { padding: 4px 10px; background: #eef; border-radius: 10px; font-size: 12px; }
+        a { text-decoration: none; color: #2b59ff; }
+        .header { display: flex; justify-content: space-between; align-items: center; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="card header">
+        <div>
+            <h2>Core Java Practice</h2>
+            <p th:text="'User: ' + ${userId}"></p>
+        </div>
+        <div>
+            <a th:href="@{'/progress'(userId=${userId})}">View Progress</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Progress</h3>
+        <p th:text="'Completed ' + ${progress.completedExercises} + ' of ' + ${progress.totalExercises}"></p>
+        <p th:text="'Average score: ' + ${#numbers.formatDecimal(progress.averageScore,1,2)} + '%'" ></p>
+    </div>
+
+    <div class="card">
+        <h3>Exercises</h3>
+        <div th:each="entry : ${groupedExercises}">
+            <h4 th:text="${entry.key}"></h4>
+            <div class="grid">
+                <div class="card" th:each="exercise : ${entry.value}">
+                    <h4 th:text="${exercise.title}"></h4>
+                    <p><span class="badge" th:text="${exercise.topic}"></span></p>
+                    <p th:text="'Difficulty: ' + ${exercise.difficulty}"></p>
+                    <a th:href="@{'/exercises/' + ${exercise.id}(userId=${userId})}">Open</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

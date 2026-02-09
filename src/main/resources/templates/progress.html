@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Progress</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 24px; background: #f7f7fb; }
+        .container { max-width: 1000px; margin: 0 auto; }
+        .card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.08); margin-bottom: 20px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { padding: 8px; border-bottom: 1px solid #ddd; text-align: left; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="card">
+        <a th:href="@{'/'(userId=${progress.userId})}">← Back</a>
+        <h2>Progress</h2>
+        <p th:text="'User: ' + ${progress.userId}"></p>
+        <p th:text="'Completed ' + ${progress.completedExercises} + ' of ' + ${progress.totalExercises}"></p>
+        <p th:text="'Average score: ' + ${#numbers.formatDecimal(progress.averageScore,1,2)} + '%'" ></p>
+        <form th:action="@{'/progress/reset'(userId=${progress.userId})}" method="post">
+            <button type="submit">Reset Progress</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <table>
+            <thead>
+            <tr><th>Exercise</th><th>Score</th><th>Retry</th></tr>
+            </thead>
+            <tbody>
+            <tr th:each="entry : ${progress.entries}">
+                <td th:text="${entry.title}"></td>
+                <td th:text="${entry.score} + '%'" ></td>
+                <td>
+                    <a th:href="@{'/exercises/' + ${entry.exerciseId}(userId=${progress.userId})}">Open</a>
+                </td>
+            </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+</body>
+</html>
